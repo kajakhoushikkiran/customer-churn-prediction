@@ -1,0 +1,16 @@
+subscriber_id,churn_probability,risk_band,tenure_months,failed_recharges_6m,closure_request_logged,recommended_action,policy_source,validation_status,history_check_required
+TP00798,0.8605721223221222,High,13,3,Yes,Offer an auto-renew setup call and a 7 day grace extension.,retention_offers_policy.txt,validated,True
+TP02346,0.7996123136123136,High,52,4,Yes,Offer an auto-renew setup call and a 7 day grace extension.,retention_offers_policy.txt,validated,True
+TP00923,0.5449773741465743,High,46,1,Yes,Offer a loyalty discount of 15 percent on the next three recharges.,retention_offers_policy.txt,validated,True
+TP00453,0.6381115896839686,High,6,1,Yes,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP00986,0.7081377144523069,High,0,0,Yes,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP02228,0.5372517324037336,High,22,1,Yes,Offer a loyalty discount of 15 percent on the next three recharges.,retention_offers_policy.txt,validated,True
+TP01620,0.6832781881858359,High,5,1,Yes,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP01548,0.3988170325744459,High,34,2,No,Offer a loyalty discount of 15 percent on the next three recharges.,retention_offers_policy.txt,validated,True
+TP00061,0.5725468969687062,High,0,0,Yes,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP02317,0.4419535941117643,High,34,2,Yes,Offer a loyalty discount of 15 percent on the next three recharges.,retention_offers_policy.txt,validated,True
+TP00834,0.6639787569773441,High,10,2,Yes,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP00437,0.6563752385581388,High,1,0,Yes,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP00667,0.7789366239791772,High,7,1,No,Offer a free add-on pack for 2 months.,retention_offers_policy.txt,validated,True
+TP02113,0.7172228722474905,High,50,3,Yes,Offer an auto-renew setup call and a 7 day grace extension.,retention_offers_policy.txt,validated,True
+TP01015,0.3691429936827833,High,16,2,No,Offer a loyalty discount of 15 percent on the next three recharges.,retention_offers_policy.txt,validated,True

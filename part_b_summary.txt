@@ -1,0 +1,6 @@
+Selected model: Random Forest
+Selected threshold: 0.25
+Validation cost: 52500
+Test cost: 51600
+Logistic CV F1: 0.5059646901746897
+Random Forest CV F1: 0.41961180770765705
